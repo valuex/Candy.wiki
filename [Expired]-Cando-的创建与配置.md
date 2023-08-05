@@ -1,3 +1,4 @@
+切换到aAHK V2， 不再更新
 # 创建Cando 文件
 1. 文件名： 任意，此处定义为`CandoAHKScript.ahk`
 2. 文件格式： UTF-8
